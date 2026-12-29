@@ -1,6 +1,6 @@
 # PSR for standardized socket usage
 
-[![Latest Stable Version](https://poser.pugx.org/appserver-io-psr/socket/v/stable.png)](https://packagist.org/packages/appserver-io-psr/socket) [![Total Downloads](https://poser.pugx.org/appserver-io-psr/socket/downloads.png)](https://packagist.org/packages/appserver-io-psr/socket) [![License](https://poser.pugx.org/appserver-io-psr/socket/license.png)](https://packagist.org/packages/appserver-io-psr/socket) [![Build Status](https://travis-ci.org/appserver-io-psr/socket.png)](https://travis-ci.org/appserver-io-psr/socket)[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/appserver-io-psr/socket/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/appserver-io-psr/socket/?branch=master)[![Code Coverage](https://scrutinizer-ci.com/g/appserver-io-psr/socket/badges/coverage.png?b=master)](https://scrutinizer-ci.com/g/appserver-io-psr/socket/?branch=master)
+[![Latest Stable Version](https://poser.pugx.org/appserver-io-psr/socket/v/stable.png)](https://packagist.org/packages/appserver-io-psr/socket) [![Total Downloads](https://poser.pugx.org/appserver-io-psr/socket/downloads.png)](https://packagist.org/packages/appserver-io-psr/socket) [![License](https://poser.pugx.org/appserver-io-psr/socket/license.png)](https://packagist.org/packages/appserver-io-psr/socket) [![Tests](https://github.com/appserver-io-psr/socket/actions/workflows/tests.yml/badge.svg)](https://github.com/appserver-io-psr/socket/actions/workflows/tests.yml)
 
 ## Introduction
 

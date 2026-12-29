@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Socket;
  * @link      https://github.com/appserver-io-psr/socket
  * @link      http://www.appserver.io
  */
-class DummyTest extends \PHPUnit_Framework_TestCase
+class DummyTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * Test set server var functionality on response object.
